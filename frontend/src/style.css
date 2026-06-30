@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  background: #FBF6F2;
+  color: #3a2f2a;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: rgba(236, 138, 115, .24); }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #ecd9cf; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #e0c3b5; }
+::-webkit-scrollbar-track { background: transparent; }

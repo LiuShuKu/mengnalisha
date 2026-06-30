@@ -1,0 +1,32 @@
+# ===== Wails 构建产物 =====
+build/bin/
+
+# ===== 可执行 / 二进制 =====
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ===== 前端依赖与产物 =====
+node_modules/
+# 忽略 dist 内容，但保留目录占位（main.go 用 //go:embed frontend/dist）
+frontend/dist/*
+!frontend/dist/.gitkeep
+# Wails 生成的绑定（wails build/dev 会自动重生）
+frontend/wailsjs/
+
+# ===== 本地数据 & 敏感信息（API Key/sk 只存 %AppData%，绝不入库）=====
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+config.json
+secrets.*
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
